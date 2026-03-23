@@ -8,17 +8,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Eduardo Rauber Silva
+- Matricula: 924623
+- Proposta de projeto escolhida: Pessoas e Produções
+- Breve descrição sobre seu projeto: Objetivo de criar e disponibilizar artigos descrevendo as lições ensinadas por Justin Sung em português.
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+![alt text](public/images/wireframe.jpeg)
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![alt text](public/images/homepage.png)
